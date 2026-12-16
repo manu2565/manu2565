@@ -13,7 +13,7 @@
   <img src="assets/profile-dashboard.svg" alt="Dashboard of public repositories with primary-language comparison chart" width="100%" />
 </p>
 
-<p align="center"><sub>Snapshot from public repository metadata. The bars compare repository counts by GitHub-detected primary language; repositories without a detected language are counted separately.</sub></p>
+<p align="center"><sub>Snapshot from public repository metadata. The bars compare repository counts by GitHub-detected primary language; 12 public repositories without a detected language are counted separately.</sub></p>
 
 ## About me
 
