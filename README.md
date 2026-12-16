@@ -2,14 +2,20 @@
   <h1>Hi, I'm Manu Kumar Singh 👋</h1>
   <p><strong>I build web applications and practical tools for everyday work.</strong></p>
   <p>Full-stack development &nbsp;·&nbsp; Business workflows &nbsp;·&nbsp; SEO and reporting</p>
-  <a href="https://github.com/manu2565?tab=repositories">
-    <img alt="Explore my repositories" src="https://img.shields.io/badge/GitHub-Explore%20my%20repositories-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
+  <a href="https://github.com/manu2565?tab=repositories">Explore my repositories →</a>
 </div>
 
 ---
 
-## A little about me
+## GitHub dashboard
+
+<p align="center">
+  <img src="assets/profile-dashboard.svg" alt="Dashboard of public repositories with primary-language comparison chart" width="100%" />
+</p>
+
+<p align="center"><sub>Snapshot from public repository metadata. The bars compare repository counts by GitHub-detected primary language; repositories without a detected language are counted separately.</sub></p>
+
+## About me
 
 I enjoy building software that connects clear, useful interfaces with practical workflows. My work ranges from web experiences and APIs to business tools for client projects, SEO, and reporting.
 
